@@ -1,0 +1,2 @@
+# Contributing
+Open an issue with goal, environment, reproducible prompt and expected behavior. PRs should stay small, include before/after evidence for UI changes, and run local validation. Contribute original or properly licensed content only. Do not submit private customer data or credentials. By contributing you agree to MIT licensing for your contribution. Maintainers may reject additions that increase mandatory permissions or dilute the visual workflow.

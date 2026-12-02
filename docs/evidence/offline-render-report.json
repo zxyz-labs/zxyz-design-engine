@@ -1,0 +1,32 @@
+{
+  "scope": "Static HTML with inline CSS via set_content; HTTP navigation blocked by runtime policy. Not a successful audit.py live URL test.",
+  "results": [
+    {
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "overflow": 0,
+      "pageErrors": [],
+      "datasetToggle": "pass",
+      "screenshot": "desktop.png"
+    },
+    {
+      "viewport": "tablet",
+      "width": 768,
+      "height": 1024,
+      "overflow": 0,
+      "pageErrors": [],
+      "datasetToggle": "pass",
+      "screenshot": "tablet.png"
+    },
+    {
+      "viewport": "mobile",
+      "width": 390,
+      "height": 844,
+      "overflow": 0,
+      "pageErrors": [],
+      "datasetToggle": "pass",
+      "screenshot": "mobile.png"
+    }
+  ]
+}
